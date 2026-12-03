@@ -127,7 +127,10 @@ int main(){
     // Automobile macchina = Automobile(2, "DF567DD", "bianco", "Turbo", "Ford", "Fiesta", 4, "Benzina", 5);
     // Motocicletta moto = Motocicletta(3, "ER259LL", "grigio", "boxer", "Honda", "Hornet",2, true);
     // Camion camion = Camion(4, "DP028CX", "verde", "12 V", "Iveco", "MK3", 8, false, 2460);
-    cout << "Inserisci i dati del nuovo veicolo"<<endl;
+   
+
+
+   cout << "Inserisci i dati del nuovo veicolo"<<endl;
     Veicolo veicolo;
     cout << "Inserisci i dati della nuova automobile"<< endl;
     Automobile macchina;
